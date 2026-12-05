@@ -10,12 +10,13 @@
 #  - Instala só o que faltar entre: python, ffmpeg, python-pillow (pkg, gratuitos). Nada de edge-tts.
 #  - Shorts usam EXCLUSIVAMENTE o MP3 Lucas Calmo fornecido; sem ele, para.
 #  - Não publica nada. Não lê .env/tokens.
-#  - Testes aprovados ficam em ~/vnx/vnx-cinematico/.estado e não são repetidos (use --forcar).
+#  - Testes aprovados ficam em ~/vnx/.estado-cinematico e não são repetidos (use --forcar).
 set -euo pipefail
 
 REPO="fonsecawalison88-jpg/vertex-nox"
 BRANCH="claude/vertex-nox-production-package-pg934k"
-BASE="$HOME/vnx"; PKG="$BASE/vnx-cinematico"; EST="$PKG/.estado"
+BASE="$HOME/vnx"; PKG="$BASE/vnx-cinematico"; EST="$BASE/.estado-cinematico"
+mkdir -p "$BASE"
 MP3="${1:-$HOME/storage/shared/Download/lucas_calmo.mp3}"
 FORCAR=0; for a in "$@"; do [ "$a" = "--forcar" ] && FORCAR=1; done
 [ "$MP3" = "--forcar" ] && MP3="$HOME/storage/shared/Download/lucas_calmo.mp3"
@@ -68,7 +69,6 @@ curl -fsSL "https://codeload.github.com/$REPO/tar.gz/refs/heads/$BRANCH" -o "$TM
 tar -xzf "$TMP/p.tgz" -C "$TMP" --wildcards '*/pacotes/vnx-cinematico/*' || falha "pacote não encontrado no branch"
 NOVO="$(find "$TMP" -maxdepth 3 -type d -path '*/pacotes/vnx-cinematico' | head -1)"
 [ -f "$NOVO/vnx_cine/motor.py" ] || falha "pacote incompleto"
-[ -f "$EST" ] && cp "$EST" "$NOVO/.estado"
 [ -d "$PKG/render" ] && mv "$PKG/render" "$NOVO/render"
 rm -rf "$PKG.old"; [ -d "$PKG" ] && mv "$PKG" "$PKG.old"
 mv "$NOVO" "$PKG"; rm -rf "$TMP" "$PKG.old"
