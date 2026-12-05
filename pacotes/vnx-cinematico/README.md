@@ -46,10 +46,15 @@ No projeto: `formato` (`short`/`longo`), `narracao`, `legenda_narracao`, `trilha
 
 ## Voz — Lucas Calmo (Shorts)
 
-`config/voz.json → short.referencia = "Lucas Calmo"`. O motor usa o MP3 que você já gera com essa
-voz (`voz/narracao.mp3`, + `.srt` se houver, para sincronia exata) e aplica o tratamento do perfil.
-Sem o arquivo, gera com Edge TTS grátis (`pt-BR-AntonioNeural`, -10 %, -6 Hz) — aproximação,
-não é a mesma voz. Nenhum serviço pago é chamado.
+`config/voz.json → short.modo = "arquivo_obrigatorio"`. Os Shorts usam **exclusivamente** o MP3 da
+voz Lucas Calmo fornecido manualmente (+ `.srt`/`.vtt` com o mesmo nome, se houver, para sincronia
+exata). Sem o MP3, o render **para** — não há troca automática por Edge TTS. Nenhum serviço pago.
+
+## Instalação + prévia no Termux (um comando)
+
+```bash
+curl -fsSLo ~/vnx-previa.sh https://raw.githubusercontent.com/fonsecawalison88-jpg/vertex-nox/claude/vertex-nox-production-package-pg934k/pacotes/vnx-cinematico/scripts/termux_previa.sh && bash ~/vnx-previa.sh ~/storage/shared/Download/lucas_calmo.mp3
+```
 
 ## Proposta de integração ao agente (`~/youtube-automation-agent`) — NÃO aplicada
 
