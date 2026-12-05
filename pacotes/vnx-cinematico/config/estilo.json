@@ -1,0 +1,44 @@
+{
+  "_doc": "Identidade visual VÉRTEX NÓX (dossiê dark, azul frio x laranja). Cores ASS em &HBBGGRR.",
+  "fps": 30,
+  "formatos": {
+    "longo": {"w": 1920, "h": 1080},
+    "short": {"w": 1080, "h": 1920}
+  },
+  "grade": {
+    "contraste": 1.06, "saturacao": 0.92, "brilho": -0.02,
+    "teal_laranja": "colorbalance=rs=0.05:bs=-0.06:rh=0.04:bh=-0.05:gm=-0.01",
+    "vinheta": "PI/5", "grao": 4
+  },
+  "camera": {
+    "zoom_longo": 0.12, "zoom_short": 0.10, "superamostragem": 2
+  },
+  "transicao": {"padrao": "fade", "duracao": 0.5, "grupo": 12, "fade_in": 0.6, "fade_out": 1.5},
+  "cores": {
+    "texto": "&H00FFFFFF", "destaque": "&H0000D7FF", "contorno": "&H00000000",
+    "etiqueta_fundo": "&H20101010", "etiqueta_texto": "&H00E8F0F5", "alerta": "&H002E2ED6"
+  },
+  "fontes": {
+    "legenda": "Anton", "gigante": "Anton", "etiqueta": "Special Elite",
+    "titulo": "Bebas Neue", "polaroid": "Special Elite"
+  },
+  "legenda": {
+    "palavras_por_bloco": 3, "pop_ms": 90, "escala_pop": 118,
+    "longo": {"tamanho": 64, "margem_v": 90, "alinhamento": 2},
+    "short": {"tamanho": 96, "margem_v": 470, "alinhamento": 2}
+  },
+  "polaroid": {
+    "borda": 0.06, "rodape": 0.24, "papel": [238, 234, 224], "sombra": 26,
+    "rotacao_max": 6, "fita": true, "entrada_s": 0.45
+  },
+  "painel": {
+    "fundo": [26, 22, 20], "cortica": [92, 66, 44], "fio": [178, 24, 24],
+    "alfinete": [200, 30, 30], "nota": [236, 214, 120], "modo": "escuro"
+  },
+  "audio": {
+    "lufs": -14, "tp": -1.5, "lra": 11,
+    "trilha_db": -20, "vento_db": -24, "sfx_db": -8,
+    "duck": {"threshold": 0.04, "ratio": 8, "attack": 20, "release": 450}
+  },
+  "saida": "-c:v libx264 -preset {preset} -crf {crf} -pix_fmt yuv420p -profile:v high -level 4.1 -movflags +faststart -c:a aac -b:a 192k -ar 48000"
+}

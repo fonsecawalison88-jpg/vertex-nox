@@ -1,0 +1,19 @@
+{
+  "_doc": "Voz dos Shorts: referência 'Lucas Calmo'. O motor NÃO usa serviço pago: usa o MP3 que você já gera com a voz Lucas Calmo no app de origem. Sem o arquivo, cai no Edge TTS (grátis) com perfil calmo aproximado.",
+  "short": {
+    "referencia": "Lucas Calmo",
+    "modo": "arquivo_ou_edge",
+    "arquivo": "voz/narracao.mp3",
+    "edge_tts": {"voz": "pt-BR-AntonioNeural", "rate": "-10%", "pitch": "-6Hz", "volume": "+0%"},
+    "ritmo_ppm": 135,
+    "pos_processamento": "highpass=f=75,lowpass=f=12500,equalizer=f=180:t=q:w=1.1:g=2.5,equalizer=f=3200:t=q:w=1.4:g=-1.5,acompressor=threshold=-20dB:ratio=3:attack=8:release=180:makeup=2,adeclick"
+  },
+  "longo": {
+    "referencia": "narração grave documental",
+    "modo": "arquivo_ou_edge",
+    "arquivo": "voz/narracao.mp3",
+    "edge_tts": {"voz": "pt-BR-AntonioNeural", "rate": "-6%", "pitch": "-4Hz", "volume": "+0%"},
+    "ritmo_ppm": 140,
+    "pos_processamento": "highpass=f=70,acompressor=threshold=-18dB:ratio=3:attack=10:release=200:makeup=2"
+  }
+}

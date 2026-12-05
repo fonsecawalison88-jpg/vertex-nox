@@ -1,0 +1,7 @@
+render/
+_trabalho/
+__pycache__/
+*.pyc
+exemplo/render/
+exemplo/voz/narracao.mp3
+originais/

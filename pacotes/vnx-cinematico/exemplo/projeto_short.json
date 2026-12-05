@@ -1,0 +1,19 @@
+{
+  "id": "exemplo-bloop",
+  "formato": "short",
+  "_voz": "Shorts usam a referência Lucas Calmo (config/voz.json): coloque o MP3 em voz/narracao.mp3 (+ .srt opcional).",
+  "narracao": "voz/narracao.mp3",
+  "destaques": ["Bloop", "oceano", "ninguém"],
+  "cenas": [
+    {"tipo": "imagem", "arquivo": "img/C01.jpg", "texto": "Em 1997, o oceano gritou.",
+     "gancho": "O OCEANO *GRITOU*", "etiqueta": "PACÍFICO SUL · 1997", "camera": "push"},
+    {"tipo": "polaroid", "arquivo": "img/C02.jpg", "legenda_foto": "Hidrofone NOAA — 1997",
+     "texto": "Um som tão alto que atravessou cinco mil quilômetros.", "etiqueta": "5.000 KM", "transicao": "fadeblack"},
+    {"tipo": "imagem", "arquivo": "img/C03.jpg", "texto": "Os cientistas chamaram de Bloop.",
+     "gigante": "BLOOP", "flash": true, "camera": "tremor", "transicao": "corte"},
+    {"tipo": "painel", "texto": "E até hoje, ninguém sabe dizer com certeza o que era.",
+     "fotos": [{"arquivo": "img/C04.jpg", "legenda": "Sinal 1"}, {"arquivo": "img/C05.jpg", "legenda": "Gelo?"},
+               {"arquivo": "img/C01.jpg", "legenda": "Criatura?"}],
+     "notas": [{"texto": "Origem: 50°S 100°O", "perto": 0}], "etiqueta": "ARQUIVO VÉRTEX", "transicao": "dissolve"}
+  ]
+}

@@ -1,0 +1,4 @@
+# Python 3.10+ (Termux: pkg install python)
+Pillow>=9.0        # Termux: pkg install python-pillow (evita compilar)
+edge-tts>=6.1      # opcional: fallback gratuito de voz quando não houver o MP3 Lucas Calmo
+# Binários: ffmpeg/ffprobe com libx264, libass e lavfi (Termux: pkg install ffmpeg)
